@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Estates | إدم إستيتس — مجتمع سكني فاخر بالتجمع الخامس</title>
+  <meta
+    name="description"
+    content="كمبوند إدم إستيتس (Adam Estates) في قلب التجمع الخامس بالقاهرة الجديدة — وحدات سكنية فاخرة، 75% مساحات خضراء وبحيرات، وخطط سداد مرنة حتى 8 سنوات."
+  />
+  <meta name="theme-color" content="#faf8f5" />
+
+  <!-- Google Fonts: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= Sticky Glassmorphic Header ================= -->
+  <header class="site-header" id="top-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Adam Estates | إدم إستيتس - العودة للأعلى">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10 26V14L18 9L26 14V26" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M15 26V19H21V26" stroke="#a67c37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Adam Estates <span class="brand-sep">|</span> إدم إستيتس</span>
+          <span class="brand-subtitle">التجمع الخامس · القاهرة الجديدة</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="#about" class="nav-link">عن المشروع</a>
+        <a href="#units" class="nav-link">الوحدات</a>
+        <a href="#calculator" class="nav-link">حاسبة الأقساط</a>
+        <a href="#amenities" class="nav-link">المرافق</a>
+        <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">احجز معاينة</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    aria-label="القائمة الجانبية"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <span class="brand-title">Adam Estates | إدم إستيتس</span>
+      <button type="button" class="icon-close-btn" id="mobile-menu-close" aria-label="إغلاق القائمة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="روابط الجوال">
+      <a href="#about" class="drawer-link">عن المشروع</a>
+      <a href="#units" class="drawer-link">الوحدات</a>
+      <a href="#calculator" class="drawer-link">حاسبة الأقساط</a>
+      <a href="#amenities" class="drawer-link">المرافق</a>
+      <a href="#location" class="drawer-link">الموقع الاستراتيجي</a>
+      <a href="#faq" class="drawer-link">الأسئلة الشائعة</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="#booking" class="btn btn-primary btn-full drawer-cta">احجز معاينة خاصة</a>
+      <p class="drawer-contact">المبيعات المباشرة: <span dir="ltr">01000000000</span></p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= Cinematic Hero Section ================= -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <span class="eyebrow-badge">
+            <span class="dot" aria-hidden="true"></span>
+            طرح حصري في قلب التجمع الخامس
+          </span>
+          <h1 class="hero-title">
+            حياة معمارية راقية حيث تلتقي
+            <span class="text-accent">الخصوصية بالطبيعة</span>
+          </h1>
+          <p class="hero-subtitle">
+            في كمبوند <strong>إدم إستيتس (Adam Estates)</strong>، نعيد صياغة مفهوم السكن الفاخر في القاهرة الجديدة عبر تصميمات معمارية معاصرة، مساحات خضراء وبحيرات تغطي ثلاثة أرباع المشروع، وأنظمة سداد مرنة صُممت لتلائم تطلعاتك.
+          </p>
+          <div class="hero-ctas">
+            <a href="#units" class="btn btn-primary btn-lg">
+              <span>استكشف الوحدات</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#calculator" class="btn btn-outline btn-lg">احسب قسطك الآن</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-compound.jpg"
+              alt="منظور معماري لكمبوند إدم إستيتس في التجمع الخامس وقت الغروب"
+              width="1200"
+              height="800"
+              fetchpriority="high"
+            />
+            <div class="hero-floating-card">
+              <span class="floating-label">إطلالات بانورامية</span>
+              <strong class="floating-value">بحيرات كريستالية وحدائق خاصة</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Counter Strip -->
+      <div class="container">
+        <div class="kpi-strip" id="kpi-strip" data-reveal>
+          <article class="kpi-item">
+            <div class="kpi-value" data-counter data-target="75" data-suffix="%">0%</div>
+            <div class="kpi-label">مساحات خضراء وبحيرات</div>
+          </article>
+          <article class="kpi-item">
+            <div class="kpi-value" data-counter data-target="8" data-suffix=" سنوات">0 سنوات</div>
+            <div class="kpi-label">أطول فترة سداد</div>
+          </article>
+          <article class="kpi-item">
+            <div class="kpi-value" data-counter data-type="text" data-final="24/7">24/7</div>
+            <div class="kpi-label">أمن وحراسة ذكية</div>
+          </article>
+          <article class="kpi-item">
+            <div class="kpi-value" data-counter data-target="2027" data-start="2020">2020</div>
+            <div class="kpi-label">بدء التسليم</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= About / Architectural Philosophy ================= -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-lead" data-reveal>
+          <span class="section-tag">عن المشروع</span>
+          <h2 class="section-title">فلسفة معمارية تمنح كل وحدة إطلالة مفتوحة وخصوصية تامة</h2>
+        </div>
+        <div class="about-body" data-reveal>
+          <p>
+            يمتد كمبوند <strong>Adam Estates | إدم إستيتس</strong> على مساحة مخططة بعناية فائقة في المربع الذهبي بالتجمع الخامس، حيث خُصصت نسبة <strong>25% فقط للمباني</strong> مقابل <strong>75% للحدائق، المسطحات المائية، وممرات المشاة</strong> الخالية تماماً من حركة السيارات السطحية.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <strong>تصميم منخفض الكثافة</strong>
+              <span>تباعد مدروس بين المباني يضمن التهوية الطبيعية والضوء طوال اليوم.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>بنية ذكية ومستدامة</strong>
+              <span>واجهات حجرية عازلة للحرارة، طاقة شمسية للمناطق العامة، وشبكة ألياف ضوئية.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Interactive Units Showcase & Filter ================= -->
+    <section class="section units-section" id="units">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-tag">الوحدات السكنية</span>
+            <h2 class="section-title">اختر وحدتك المثالية في إدم إستيتس</h2>
+          </div>
+          <p class="section-desc">
+            تشكيلة مختارة من الشقق الفاخرة، الدوبلكس بحديقة، والفيلات المستقلة بتصميمات رحبة وتشطيبات متكاملة.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="تصفية الوحدات حسب النوع" data-reveal>
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+            <span>الكل</span>
+            <span class="count-badge" data-count-for="all">0</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="apartment">
+            <span>شقق فاخرة</span>
+            <span class="count-badge" data-count-for="apartment">0</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="duplex">
+            <span>دوبلكس</span>
+            <span class="count-badge" data-count-for="duplex">0</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="villa">
+            <span>فيلات مستقلة</span>
+            <span class="count-badge" data-count-for="villa">0</span>
+          </button>
+        </div>
+
+        <!-- Dynamic Units Grid -->
+        <div class="units-grid" id="units-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= Interactive Installment Calculator ================= -->
+    <section class="section calculator-section" id="calculator">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-tag">حاسبة الأقساط التفاعلية</span>
+            <h2 class="section-title">صمّم خطة السداد المناسبة لميزانيتك</h2>
+          </div>
+          <p class="section-desc">
+            حرّك المؤشرات لحساب قيمة المقدم والأقساط الدورية فوراً، أو اضغط «احسب القسط» على أي وحدة لاحتسابها تلقائياً.
+          </p>
+        </div>
+
+        <div class="calculator-card" data-reveal>
+          <div class="calc-controls">
+            <!-- Unit Price Slider -->
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calc-price" class="slider-label">سعر الوحدة</label>
+                <output for="calc-price" class="slider-output" id="calc-price-display">7,500,000 ج.م</output>
+              </div>
+              <input
+                type="range"
+                id="calc-price"
+                class="range-input"
+                min="3000000"
+                max="18000000"
+                step="100000"
+                value="7500000"
+              />
+              <div class="slider-bounds">
+                <span>3,000,000 ج.م</span>
+                <span>18,000,000 ج.م</span>
+              </div>
+            </div>
+
+            <!-- Down Payment Slider -->
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calc-downpayment" class="slider-label">نسبة المقدم</label>
+                <output for="calc-downpayment" class="slider-output" id="calc-downpayment-display">15%</output>
+              </div>
+              <input
+                type="range"
+                id="calc-downpayment"
+                class="range-input"
+                min="10"
+                max="50"
+                step="5"
+                value="15"
+              />
+              <div class="slider-bounds">
+                <span>10%</span>
+                <span>50%</span>
+              </div>
+            </div>
+
+            <!-- Years Slider -->
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="calc-years" class="slider-label">سنوات التقسيط</label>
+                <output for="calc-years" class="slider-output" id="calc-years-display">8 سنوات</output>
+              </div>
+              <input
+                type="range"
+                id="calc-years"
+                class="range-input"
+                min="3"
+                max="8"
+                step="1"
+                value="8"
+              />
+              <div class="slider-bounds">
+                <span>3 سنوات</span>
+                <span>8 سنوات</span>
+              </div>
+            </div>
+
+            <!-- Frequency Toggle -->
+            <div class="frequency-group">
+              <span class="slider-label">دورية السداد</span>
+              <div class="segmented-toggle" role="group" aria-label="دورية السداد">
+                <button type="button" class="freq-btn is-active" data-freq="monthly" aria-pressed="true">
+                  شهري
+                </button>
+                <button type="button" class="freq-btn" data-freq="quarterly" aria-pressed="false">
+                  ربع سنوي
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Calculation Summary -->
+          <div class="calc-summary">
+            <div class="summary-top">
+              <span class="summary-eyebrow">ملخص خطة السداد التقديرية</span>
+              <h3 class="summary-main-label" id="summary-installment-label">قيمة القسط الشهري</h3>
+              <div class="summary-main-value" id="summary-installment-value">0 ج.م</div>
+              <p class="summary-subnote" id="summary-installments-count">إجمالي 96 قسطاً متساوياً بدون فوائد</p>
+            </div>
+
+            <div class="summary-breakdown">
+              <div class="breakdown-row">
+                <span>قيمة المقدم</span>
+                <strong id="summary-downpayment-value">0 ج.م</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>المبلغ المتبقي للتقسيط</span>
+                <strong id="summary-remaining-value">0 ج.م</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>مدة السداد</span>
+                <strong id="summary-years-value">8 سنوات</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full btn-lg" id="book-plan-btn">
+              احجز هذه الخطة
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Compound Amenities & Lifestyle Grid ================= -->
+    <section class="section amenities-section" id="amenities">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="section-tag">المرافق وأسلوب الحياة</span>
+            <h2 class="section-title">كل ما تحتاجه لحياة متكاملة داخل أسوار الكمبوند</h2>
+          </div>
+          <p class="section-desc">
+            مرافق خدمية وترفيهية مصممة بعناية لتوفر لك ولأسرتك أعلى درجات الراحة والأمان والاستدامة.
+          </p>
+        </div>
+
+        <div class="amenities-grid">
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M3 21H21M5 21V9L12 4L19 9V21M9 21V14H15V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>كلوب هاوس فاخر</h3>
+            <p>مبنى اجتماعي وسبا متكامل وصالات استقبال خاصة لقاطني الكمبوند.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M3 16C5 14.5 7 14.5 9 16C11 17.5 13 17.5 15 16C17 14.5 19 14.5 21 16M3 20C5 18.5 7 18.5 9 20C11 21.5 13 21.5 15 20C17 18.5 19 18.5 21 20M8 12V6C8 4.9 8.9 4 10 4C11.1 4 12 4.9 12 6M15 12V7C15 5.9 15.9 5 17 5C18.1 5 19 5.9 19 7M6 10H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>حمامات سباحة مدفأة</h3>
+            <p>مسابح متنوعة الأعماق تعمل بأنظمة تدفئة ذكية للاستمتاع طوال العام.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <circle cx="6.5" cy="17.5" r="3" stroke="currentColor" stroke-width="1.6" />
+                <circle cx="17.5" cy="17.5" r="3" stroke="currentColor" stroke-width="1.6" />
+                <path d="M6.5 17.5L10 10H14L17.5 17.5M10 10L8.5 7H6M14 10L15.5 7H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>تراك جري ودراجات</h3>
+            <p>مسارات مخصصة بطول 3.5 كم وسط الحدائق بعيداً عن مسارات السيارات.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 9L5.5 4H18.5L20 9M4 9H20M4 9V20H20V9M9 20V14H15V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>منطقة تجارية</h3>
+            <p>ممشى تجاري يضم مطاعم عالمية، كافيهات، وسوبرماركت لخدمتك يومياً.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6" />
+                <path d="M12 2V3M12 13V14M6 8H7M17 8H18M4 20L6 15H18L20 20H4Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>أنظمة طاقة شمسية</h3>
+            <p>توليد طاقة نظيفة لإنارة الطرق والمرافق العامة وخفض تكاليف الصيانة.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 18V12L6.5 7H17.5L20 12V18M4 18H20M4 18V20M20 18V20M7 14H8.5M15.5 14H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M2 5L12 2L22 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>جراجات تحت الأرض</h3>
+            <p>مواقف مغطاة ومؤمنة بالكامل أسفل جميع العمارات مع نقاط شحن كهربائية.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L4 6.5V12C4 16.5 7.4 20.5 12 21.5C16.6 20.5 20 16.5 20 12V6.5L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>أمن وحراسة ذكية 24/7</h3>
+            <p>بوابات إلكترونية بنظام التعرف على اللوحات وكاميرات مراقبة مركزية.</p>
+          </article>
+
+          <article class="amenity-card" data-reveal>
+            <div class="amenity-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21V11M12 11C12 7.5 9.5 5 6 5C6 8.5 8.5 11 12 11ZM12 11C12 7.5 14.5 5 18 5C18 8.5 15.5 11 12 11Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M4 21H20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>بحيرات وحدائق ترفيهية</h3>
+            <p>75% مسطحات خضراء وبحيرات كريستالية مع مناطق آمنة مخصصة للأطفال.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Strategic Location & Nearby Landmarks ================= -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="location-card" data-reveal>
+          <div class="location-info">
+            <span class="section-tag">الموقع الاستراتيجي</span>
+            <h2 class="section-title">في قلب التجمع الخامس، على بُعد دقائق من كل وجهاتك</h2>
+            <p class="section-desc">
+              موقع محوري يربطك مباشرة بأهم المحاور الرئيسية والجامعات ومناطق الأعمال في شرق القاهرة.
+            </p>
+
+            <div class="landmarks-grid">
+              <div class="landmark-item">
+                <span class="landmark-time">5 دقائق</span>
+                <span class="landmark-name">من الجامعة الأمريكية (AUC)</span>
+              </div>
+              <div class="landmark-item">
+                <span class="landmark-time">10 دقائق</span>
+                <span class="landmark-name">من طريق السويس</span>
+              </div>
+              <div class="landmark-item">
+                <span class="landmark-time">15 دقيقة</span>
+                <span class="landmark-name">من العاصمة الإدارية</span>
+              </div>
+              <div class="landmark-item">
+                <span class="landmark-time">20 دقيقة</span>
+                <span class="landmark-name">من مطار القاهرة الدولي</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Architectural Proximity Diagram -->
+          <div class="location-visual" aria-hidden="true">
+            <svg viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg">
+              <rect width="420" height="340" rx="20" fill="#faf8f5" stroke="#e7e0d4" />
+              <circle cx="210" cy="170" r="130" stroke="#e7e0d4" stroke-dasharray="6 6" />
+              <circle cx="210" cy="170" r="88" stroke="#e7e0d4" stroke-dasharray="4 4" />
+              <circle cx="210" cy="170" r="46" fill="#a67c37" fill-opacity="0.12" stroke="#a67c37" stroke-width="1.5" />
+
+              <!-- Connecting lines -->
+              <line x1="210" y1="170" x2="92" y2="84" stroke="#a67c37" stroke-opacity="0.45" stroke-width="1.4" />
+              <line x1="210" y1="170" x2="328" y2="92" stroke="#a67c37" stroke-opacity="0.45" stroke-width="1.4" />
+              <line x1="210" y1="170" x2="322" y2="254" stroke="#a67c37" stroke-opacity="0.45" stroke-width="1.4" />
+              <line x1="210" y1="170" x2="98" y2="254" stroke="#a67c37" stroke-opacity="0.45" stroke-width="1.4" />
+
+              <!-- Center Hub -->
+              <circle cx="210" cy="170" r="14" fill="#a67c37" />
+              <text x="210" y="202" text-anchor="middle" fill="#141311" font-family="Cairo, sans-serif" font-size="13" font-weight="700">إدم إستيتس</text>
+
+              <!-- Nodes -->
+              <g>
+                <circle cx="92" cy="84" r="9" fill="#ffffff" stroke="#a67c37" stroke-width="2" />
+                <text x="92" y="64" text-anchor="middle" fill="#141311" font-family="Cairo, sans-serif" font-size="12" font-weight="700">5 د · الجامعة الأمريكية</text>
+              </g>
+              <g>
+                <circle cx="328" cy="92" r="9" fill="#ffffff" stroke="#a67c37" stroke-width="2" />
+                <text x="328" y="72" text-anchor="middle" fill="#141311" font-family="Cairo, sans-serif" font-size="12" font-weight="700">10 د · طريق السويس</text>
+              </g>
+              <g>
+                <circle cx="322" cy="254" r="9" fill="#ffffff" stroke="#a67c37" stroke-width="2" />
+                <text x="322" y="282" text-anchor="middle" fill="#141311" font-family="Cairo, sans-serif" font-size="12" font-weight="700">15 د · العاصمة الإدارية</text>
+              </g>
+              <g>
+                <circle cx="98" cy="254" r="9" fill="#ffffff" stroke="#a67c37" stroke-width="2" />
+                <text x="98" y="282" text-anchor="middle" fill="#141311" font-family="Cairo, sans-serif" font-size="12" font-weight="700">20 د · مطار القاهرة</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Interactive FAQ Accordion ================= -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header centered" data-reveal>
+          <span class="section-tag">الأسئلة الشائعة</span>
+          <h2 class="section-title">إجابات واضحة لكل ما يهمك قبل التعاقد</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list" data-reveal>
+          <article class="faq-item is-open">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>ما هو نظام التشطيب المتاح للوحدات؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>تُسلّم الشقق الفاخرة والدوبلكس بتشطيب فندقي متكامل يشمل التكييفات المركزية وأنظمة المنزل الذكي، بينما تتوفر الفيلات المستقلة بنظام النصف تشطيب أو التشطيب الكامل حسب رغبة العميل.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>ما هي مواعيد التسليم المحددة للمرحلة الحالية؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p>يبدأ تسليم المرحلة الأولى من المشروع في الربع الثاني من عام 2027، مع التزام تعاقدي واضح في الجدول الزمني لجميع الوحدات السكنية والمرافق الأساسية.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>كيف تُحتسب وديعة الصيانة ومتى يتم سدادها؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p>تبلغ وديعة الصيانة 8% من قيمة الوحدة وتُخصص بالكامل لإدارة وتشغيل المرافق والأمن والحدائق، ويتم سدادها قبل موعد الاستلام بـ 6 أشهر أو تقسيطها على دفعتين.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>ما هي أنظمة السداد المتاحة وهل توجد فوائد؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p>نوفر خطط سداد مرنة تبدأ من 10% مقدم وتقسيط متساوٍ بدون فوائد حتى 8 سنوات بأقساط شهرية أو ربع سنوية، كما يتوفر خصم خاص عند السداد الفوري (الكاش).</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>هل تشمل الوحدة مكاناً في الجراج وعضوية الكلوب هاوس؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p>نعم، كل وحدة تحصل على مكان مخصص في الجراجات تحت الأرض، كما تشمل التعاقدات الحالية أولوية الانضمام لعضوية الكلوب هاوس للملاك.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>كيف يمكنني حجز معاينة خاصة لموقع المشروع؟</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+              <div class="faq-panel-inner">
+                <p>يمكنك ملء نموذج حجز المعاينة بالأسفل أو تحديد خطتك عبر حاسبة الأقساط والضغط على «احجز هذه الخطة»، وسيتواصل معك مستشار المبيعات لتأكيد الموعد وتوفير كتيب الأسعار.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Private Viewing & Brochure Request Form ================= -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-wrapper" data-reveal>
+          <div class="booking-intro">
+            <span class="section-tag">حجز معاينة خاصة</span>
+            <h2 class="section-title">اطلب كتيب المشروع وحدد موعد زيارتك</h2>
+            <p class="section-desc">
+              فريق الاستشارات العقارية في إدم إستيتس جاهز لاستقبالك في مقر المشروع بالتجمع الخامس ومساعدتك في اختيار الوحدة والخطة الأنسب لك.
+            </p>
+            <ul class="booking-perks">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 13L9 17L19 7" stroke="#a67c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>جولة خاصة في نماذج الوحدات والماكيت المعماري</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 13L9 17L19 7" stroke="#a67c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>استلام كتيب الأسعار والمخططات الهندسية الكاملة</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 13L9 17L19 7" stroke="#a67c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>استشارة مجانية لتصميم خطة سداد مخصصة</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="booking-form-card">
+            <form id="booking-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="fullName">الاسم الكامل <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="مثال: أحمد محمد علي"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-fullName" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">رقم الموبايل <span class="req">*</span></label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    dir="ltr"
+                    placeholder="01XXXXXXXXX"
+                    autocomplete="tel"
+                    inputmode="numeric"
+                    required
+                  />
+                  <span class="field-error" id="error-phone" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="unitType">نوع الوحدة المطلوبة <span class="req">*</span></label>
+                  <select id="unitType" name="unitType" required>
+                    <option value="">اختر نوع الوحدة</option>
+                    <option value="شقق فاخرة">شقة فاخرة</option>
+                    <option value="دوبلكس">دوبلكس</option>
+                    <option value="فيلات مستقلة">فيلا مستقلة</option>
+                  </select>
+                  <span class="field-error" id="error-unitType" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="visitDate">الموعد المفضل للزيارة <span class="req">*</span></label>
+                  <input type="date" id="visitDate" name="visitDate" required />
+                  <span class="field-error" id="error-visitDate" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="notes">ملاحظات إضافية أو خطة السداد المختارة</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="أضف أي استفسار أو استخدم حاسبة الأقساط لتعبئة الخطة تلقائياً..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                تأكيد طلب المعاينة والكتيب
+              </button>
+            </form>
+
+            <!-- Confirmation Card -->
+            <div class="booking-success" id="booking-success" hidden aria-live="polite">
+              <div class="success-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>تم استلام طلبك بنجاح!</h3>
+              <p id="booking-success-message">
+                شكراً لتواصلك مع إدم إستيتس. سيتصل بك أحد مستشارينا العقاريين قريباً لتأكيد موعد المعاينة وإرسال الكتيب.
+              </p>
+              <button type="button" class="btn btn-outline" id="new-booking-btn">إرسال طلب جديد</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-title">Adam Estates | إدم إستيتس</div>
+        <p>
+          مجتمع سكني متكامل في قلب التجمع الخامس بالقاهرة الجديدة، يجمع بين الفخامة المعمارية والطبيعة الهادئة وخطط السداد المرنة.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#about">عن المشروع</a></li>
+          <li><a href="#units">الوحدات السكنية</a></li>
+          <li><a href="#calculator">حاسبة الأقساط</a></li>
+          <li><a href="#amenities">المرافق والخدمات</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li>المبيعات: <a href="tel:01000000000" dir="ltr">01000000000</a></li>
+          <li>الموقع: التجمع الخامس، القاهرة الجديدة</li>
+          <li>مواعيد العمل: يومياً من 10 صباحاً حتى 8 مساءً</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> Adam Estates — إدم إستيتس. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- ================= Interactive Unit Detail Modal ================= -->
+  <div class="modal-backdrop" id="unit-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-unit-title">
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="إغلاق تفاصيل الوحدة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-body-grid">
+        <div class="modal-media">
+          <img id="modal-unit-img" src="" alt="" />
+          <span class="unit-badge" id="modal-unit-category"></span>
+        </div>
+
+        <div class="modal-content">
+          <span class="modal-code" id="modal-unit-code"></span>
+          <h2 class="modal-title" id="modal-unit-title"></h2>
+          <p class="modal-price" id="modal-unit-price"></p>
+          <p class="modal-description" id="modal-unit-desc"></p>
+
+          <div class="modal-specs-grid" id="modal-unit-specs"></div>
+
+          <ul class="modal-features" id="modal-unit-features"></ul>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-book-btn">احجز معاينة للوحدة</button>
+            <button type="button" class="btn btn-outline" id="modal-calc-btn">احسب القسط</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
