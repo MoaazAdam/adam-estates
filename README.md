@@ -1,6 +1,6 @@
 # Adam Estates | إدم إستيتس — New Cairo Luxury Real Estate Landing Page
 
-A high-converting, Arabic-only (`lang="ar"`, `dir="rtl"`), zero-dependency luxury real estate landing page for **Adam Estates (إدم إستيتس)** in New Cairo (التجمع الخامس). Built with pure semantic HTML5, custom CSS3, and modular ES6+ Vanilla JavaScript — ready for instant static deployment on Vercel.
+A high-converting, Arabic (`lang="ar"`, `dir="rtl"`), zero-dependency luxury real estate landing page for **Adam Estates (إدم إستيتس)** in New Cairo (التجمع الخامس). Built with pure semantic HTML5, custom CSS3, and modular ES6+ Vanilla JavaScript — ready for instant static deployment on Vercel.
 
 ---
 
