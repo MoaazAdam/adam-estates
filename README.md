@@ -2,6 +2,23 @@
 
 A high-converting, Arabic (`lang="ar"`, `dir="rtl"`), zero-dependency luxury real estate landing page for **Adam Estates (إدم إستيتس)** in New Cairo (التجمع الخامس). Built with pure semantic HTML5, custom CSS3, and modular ES6+ Vanilla JavaScript — ready for instant static deployment on Vercel.
 
+### Live Demo
+- **Website:** https://adam-estates.vercel.app/
+
+---
+
+## Screenshots
+
+### Desktop
+| Hero & KPI Strip | Units Showcase |
+| :---: | :---: |
+| ![Hero Desktop](docs/screenshots/hero-desktop.png) | ![Units Desktop](docs/screenshots/units-desktop.png) |
+
+### Mobile
+| Hero (Mobile) | Units (Mobile) | Installment Calculator (Mobile) |
+| :---: | :---: | :---: |
+| ![Hero Mobile](docs/screenshots/hero-mobile.png) | ![Units Mobile](docs/screenshots/units-mobile.png) | ![Calculator Mobile](docs/screenshots/calculator-mobile.png) |
+
 ---
 
 ## Key Features
