@@ -8,7 +8,54 @@
     name="description"
     content="كمبوند آدم إستيتس (Adam Estates) في قلب التجمع الخامس بالقاهرة الجديدة — وحدات سكنية فاخرة، 75% مساحات خضراء وبحيرات، وخطط سداد مرنة حتى 8 سنوات."
   />
+  <meta
+    name="robots"
+    content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  />
   <meta name="theme-color" content="#faf8f5" />
+
+  <!-- Canonical & Hreflang -->
+  <link rel="canonical" href="https://adam-estates.vercel.app/" />
+  <link rel="alternate" hreflang="ar-EG" href="https://adam-estates.vercel.app/" />
+  <link rel="alternate" hreflang="ar" href="https://adam-estates.vercel.app/" />
+  <link rel="alternate" hreflang="x-default" href="https://adam-estates.vercel.app/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adam Estates | آدم إستيتس" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:title" content="Adam Estates | آدم إستيتس — مجتمع سكني فاخر بالتجمع الخامس" />
+  <meta
+    property="og:description"
+    content="كمبوند آدم إستيتس في قلب المربع الذهبي بالتجمع الخامس — شقق فاخرة، دوبلكس، وفيلات مستقلة بإطلالات على البحيرات وتقسيط حتى 8 سنوات بدون فوائد."
+  />
+  <meta property="og:url" content="https://adam-estates.vercel.app/" />
+  <meta property="og:image" content="https://adam-estates.vercel.app/assets/images/hero-compound.jpg" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta
+    property="og:image:alt"
+    content="منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب"
+  />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adam Estates | آدم إستيتس — مجتمع سكني فاخر بالتجمع الخامس" />
+  <meta
+    name="twitter:description"
+    content="كمبوند آدم إستيتس في قلب المربع الذهبي بالتجمع الخامس — شقق فاخرة، دوبلكس، وفيلات مستقلة بتقسيط حتى 8 سنوات بدون فوائد."
+  />
+  <meta name="twitter:image" content="https://adam-estates.vercel.app/assets/images/hero-compound.jpg" />
+  <meta
+    name="twitter:image:alt"
+    content="منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب"
+  />
+
+  <!-- Progressive Enhancement Flag (runs before CSS so [data-reveal] never hides no-JS content) -->
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Google Fonts: Cairo & Tajawal -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,6 +66,297 @@
   />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ApartmentComplex",
+          "@id": "https://adam-estates.vercel.app/#complex",
+          "name": "Adam Estates | آدم إستيتس",
+          "alternateName": "آدم إستيتس",
+          "description": "مجتمع سكني فاخر متكامل في قلب المربع الذهبي بالتجمع الخامس، القاهرة الجديدة، يضم شققاً فاخرة ودوبلكس وفيلات مستقلة مع 75% مساحات خضراء وبحيرات كريستالية وخطط سداد حتى 8 سنوات بدون فوائد.",
+          "url": "https://adam-estates.vercel.app/",
+          "telephone": "+201000000000",
+          "image": [
+            "https://adam-estates.vercel.app/assets/images/hero-compound.webp",
+            "https://adam-estates.vercel.app/assets/images/hero-compound.jpg"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "المربع الذهبي، التجمع الخامس",
+            "addressLocality": "القاهرة الجديدة",
+            "addressRegion": "القاهرة",
+            "addressCountry": "EG"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Saturday",
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "amenityFeature": [
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "كلوب هاوس فاخر وسبا",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "حمامات سباحة مدفأة",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "تراك جري ودراجات بطول 3.5 كم",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "منطقة تجارية ومطاعم",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "أنظمة طاقة شمسية",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "جراجات تحت الأرض ونقاط شحن كهربائية",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "أمن وحراسة ذكية 24/7",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "75% مساحات خضراء وبحيرات كريستالية",
+              "value": true
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://adam-estates.vercel.app/#units-list",
+          "name": "الوحدات السكنية المتاحة في آدم إستيتس",
+          "numberOfItems": 6,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Apartment",
+                "name": "شقة سكنية بإطلالة البحيرات (AE-A101)",
+                "description": "شقة فاخرة بتصميم عصري رحب وإطلالة مباشرة على البحيرات الكريستالية والممشى الأخضر، بمساحة 145 م² وتشطيب فندقي متكامل.",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-apartment.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 145,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 2,
+                "numberOfBathroomsTotal": 2,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 4200000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Apartment",
+                "name": "شقة كورنر ثلاث غرف (AE-A204)",
+                "description": "وحدة زاوية مميزة تضمن الخصوصية والتهوية الطبيعية من اتجاهين بمساحة 195 م² وتشطيب فندقي متكامل.",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-apartment-2.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 195,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 3,
+                "numberOfBathroomsTotal": 3,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 5800000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Apartment",
+                "name": "جاردن دوبلكس بحديقة خاصة (AE-D301)",
+                "description": "دوبلكس عائلي بمدخل خاص وحديقة خضراء مسوّرة بمساحة 260 م² وصالة استقبال مزدوجة الارتفاع.",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-duplex.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 260,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 4,
+                "numberOfBathroomsTotal": 4,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 8900000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Apartment",
+                "name": "سكاي دوبلكس بتراس بانورامي (AE-D308)",
+                "description": "إطلالة مرتفعة بانورامية على كامل كمبوند آدم إستيتس بمساحة 295 م² مع روف لاونج وتراس 60 م².",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-duplex-2.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 295,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 4,
+                "numberOfBathroomsTotal": 4,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 10400000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SingleFamilyResidence",
+                "name": "فيلا مستقلة — نموذج أوريليا (AE-V401)",
+                "description": "فيلا مستقلة بواجهات حجرية فاخرة وتفاصيل برونزية دافئة بمساحة مباني 360 م² وأرض 440 م² مع مسبح خاص.",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-villa.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 360,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 5,
+                "numberOfBathroomsTotal": 5,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 14500000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "SingleFamilyResidence",
+                "name": "فيلا مستقلة — نموذج سولاريس (AE-V405)",
+                "description": "أرقى نماذج الفيلات المستقلة في آدم إستيتس على ناصية رئيسية أمام البحيرة الكريستالية بمساحة 430 م² وأرض 560 م².",
+                "image": "https://adam-estates.vercel.app/assets/images/unit-villa-2.jpg",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": 430,
+                  "unitCode": "MTK"
+                },
+                "numberOfBedrooms": 6,
+                "numberOfBathroomsTotal": 6,
+                "offers": {
+                  "@type": "Offer",
+                  "price": 17600000,
+                  "priceCurrency": "EGP",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://adam-estates.vercel.app/#units"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://adam-estates.vercel.app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "ما هو نظام التشطيب المتاح للوحدات؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "تُسلّم الشقق الفاخرة والدوبلكس بتشطيب فندقي متكامل يشمل التكييفات المركزية وأنظمة المنزل الذكي، بينما تتوفر الفيلات المستقلة بنظام النصف تشطيب أو التشطيب الكامل حسب رغبة العميل."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ما هي مواعيد التسليم المحددة للمرحلة الحالية؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "يبدأ تسليم المرحلة الأولى من المشروع في الربع الثاني من عام 2027، مع التزام تعاقدي واضح في الجدول الزمني لجميع الوحدات السكنية والمرافق الأساسية."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كيف تُحتسب وديعة الصيانة ومتى يتم سدادها؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "تبلغ وديعة الصيانة 8% من قيمة الوحدة وتُخصص بالكامل لإدارة وتشغيل المرافق والأمن والحدائق، ويتم سدادها قبل موعد الاستلام بـ 6 أشهر أو تقسيطها على دفعتين."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ما هي أنظمة السداد المتاحة وهل توجد فوائد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "نوفر خطط سداد مرنة تبدأ من 10% مقدم وتقسيط متساوٍ بدون فوائد حتى 8 سنوات بأقساط شهرية أو ربع سنوية، كما يتوفر خصم خاص عند السداد الفوري (الكاش)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هل تشمل الوحدة مكاناً في الجراج وعضوية الكلوب هاوس؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "نعم، كل وحدة تحصل على مكان مخصص في الجراجات تحت الأرض، كما تشمل التعاقدات الحالية أولوية الانضمام لعضوية الكلوب هاوس للملاك."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كيف يمكنني حجز معاينة خاصة لموقع المشروع؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "يمكنك ملء نموذج حجز المعاينة بالأسفل أو تحديد خطتك عبر حاسبة الأقساط والضغط على «احجز هذه الخطة»، وسيتواصل معك مستشار المبيعات لتأكيد الموعد وتوفير كتيب الأسعار."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <!-- ================= Sticky Glassmorphic Header ================= -->
@@ -123,13 +461,17 @@
 
         <div class="hero-visual" data-reveal>
           <div class="hero-image-frame">
-            <img
-              src="assets/images/hero-compound.jpg"
-              alt="منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب"
-              width="1200"
-              height="800"
-              fetchpriority="high"
-            />
+            <picture>
+              <source srcset="assets/images/hero-compound.webp" type="image/webp" />
+              <img
+                src="assets/images/hero-compound.jpg"
+                alt="منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
             <div class="hero-floating-card">
               <span class="floating-label">إطلالات بانورامية</span>
               <strong class="floating-value">بحيرات كريستالية وحدائق خاصة</strong>
@@ -142,11 +484,11 @@
       <div class="container">
         <div class="kpi-strip" id="kpi-strip" data-reveal>
           <article class="kpi-item">
-            <div class="kpi-value" data-counter data-target="75" data-suffix="%">0%</div>
+            <div class="kpi-value" data-counter data-target="75" data-suffix="%">75%</div>
             <div class="kpi-label">مساحات خضراء وبحيرات</div>
           </article>
           <article class="kpi-item">
-            <div class="kpi-value" data-counter data-target="8" data-suffix=" سنوات">0 سنوات</div>
+            <div class="kpi-value" data-counter data-target="8" data-suffix=" سنوات">8 سنوات</div>
             <div class="kpi-label">أطول فترة سداد</div>
           </article>
           <article class="kpi-item">
@@ -154,7 +496,7 @@
             <div class="kpi-label">أمن وحراسة ذكية</div>
           </article>
           <article class="kpi-item">
-            <div class="kpi-value" data-counter data-target="2027" data-start="2020">2020</div>
+            <div class="kpi-value" data-counter data-target="2027" data-start="2020">2027</div>
             <div class="kpi-label">بدء التسليم</div>
           </article>
         </div>
@@ -163,25 +505,69 @@
 
     <!-- ================= About / Architectural Philosophy ================= -->
     <section class="section about-section" id="about">
-      <div class="container about-grid">
-        <div class="about-lead" data-reveal>
-          <span class="section-tag">عن المشروع</span>
-          <h2 class="section-title">فلسفة معمارية تمنح كل وحدة إطلالة مفتوحة وخصوصية تامة</h2>
-        </div>
-        <div class="about-body" data-reveal>
-          <p>
-            يمتد كمبوند <strong>Adam Estates | آدم إستيتس</strong> على مساحة مخططة بعناية فائقة في المربع الذهبي بالتجمع الخامس، حيث خُصصت نسبة <strong>25% فقط للمباني</strong> مقابل <strong>75% للحدائق، المسطحات المائية، وممرات المشاة</strong> الخالية تماماً من حركة السيارات السطحية.
-          </p>
-          <div class="about-pillars">
-            <div class="pillar-item">
-              <strong>تصميم منخفض الكثافة</strong>
-              <span>تباعد مدروس بين المباني يضمن التهوية الطبيعية والضوء طوال اليوم.</span>
-            </div>
-            <div class="pillar-item">
-              <strong>بنية ذكية ومستدامة</strong>
-              <span>واجهات حجرية عازلة للحرارة، طاقة شمسية للمناطق العامة، وشبكة ألياف ضوئية.</span>
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-lead" data-reveal>
+            <span class="section-tag">عن المشروع</span>
+            <h2 class="section-title">فلسفة معمارية تمنح كل وحدة إطلالة مفتوحة وخصوصية تامة</h2>
+          </div>
+          <div class="about-body" data-reveal>
+            <p>
+              يمتد كمبوند <strong>Adam Estates | آدم إستيتس</strong> على مساحة مخططة بعناية فائقة في المربع الذهبي بالتجمع الخامس، حيث خُصصت نسبة <strong>25% فقط للمباني</strong> مقابل <strong>75% للحدائق، المسطحات المائية، وممرات المشاة</strong> الخالية تماماً من حركة السيارات السطحية.
+            </p>
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <strong>تصميم منخفض الكثافة</strong>
+                <span>تباعد مدروس بين المباني يضمن التهوية الطبيعية والضوء طوال اليوم.</span>
+              </div>
+              <div class="pillar-item">
+                <strong>بنية ذكية ومستدامة</strong>
+                <span>واجهات حجرية عازلة للحرارة، طاقة شمسية للمناطق العامة، وشبكة ألياف ضوئية.</span>
+              </div>
             </div>
           </div>
+        </div>
+
+        <!-- Project Quick Facts -->
+        <div class="quick-facts" data-reveal aria-labelledby="quick-facts-heading">
+          <div class="quick-facts-header">
+            <span class="section-tag">ملخص المشروع</span>
+            <h3 class="quick-facts-title" id="quick-facts-heading">حقائق سريعة عن آدم إستيتس</h3>
+          </div>
+          <dl class="quick-facts-grid">
+            <div class="quick-fact-item">
+              <dt>الموقع</dt>
+              <dd>المربع الذهبي، التجمع الخامس، القاهرة الجديدة</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>نسبة البناء واللاندسكيب</dt>
+              <dd>25% مباني · 75% حدائق وبحيرات</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>نطاق المساحات</dt>
+              <dd>من 145 م² إلى 430 م²</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>نطاق الأسعار</dt>
+              <dd>من 4,200,000 ج.م إلى 17,600,000 ج.م</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>أنظمة السداد</dt>
+              <dd>مقدم من 10% وتقسيط حتى 8 سنوات بدون فوائد</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>التشطيب</dt>
+              <dd>تشطيب فندقي متكامل (ونصف تشطيب للفيلات)</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>وديعة الصيانة</dt>
+              <dd>8% قبل الاستلام بـ 6 أشهر</dd>
+            </div>
+            <div class="quick-fact-item">
+              <dt>موعد التسليم</dt>
+              <dd>الربع الثاني من عام 2027</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
@@ -203,24 +589,336 @@
         <div class="filter-bar" role="tablist" aria-label="تصفية الوحدات حسب النوع" data-reveal>
           <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
             <span>الكل</span>
-            <span class="count-badge" data-count-for="all">0</span>
+            <span class="count-badge" data-count-for="all">6</span>
           </button>
           <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="apartment">
             <span>شقق فاخرة</span>
-            <span class="count-badge" data-count-for="apartment">0</span>
+            <span class="count-badge" data-count-for="apartment">2</span>
           </button>
           <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="duplex">
             <span>دوبلكس</span>
-            <span class="count-badge" data-count-for="duplex">0</span>
+            <span class="count-badge" data-count-for="duplex">2</span>
           </button>
           <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="villa">
             <span>فيلات مستقلة</span>
-            <span class="count-badge" data-count-for="villa">0</span>
+            <span class="count-badge" data-count-for="villa">2</span>
           </button>
         </div>
 
-        <!-- Dynamic Units Grid -->
-        <div class="units-grid" id="units-grid" aria-live="polite"></div>
+        <!-- Pre-rendered Units Grid (Interactive via app.js) -->
+        <div class="units-grid" id="units-grid" aria-live="polite">
+          <article class="unit-card" data-unit-id="ae-apt-101">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-apartment.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-apartment.jpg"
+                  alt="شقة سكنية بإطلالة البحيرات - شقق فاخرة"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">شقق فاخرة</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">شقة سكنية بإطلالة البحيرات</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>145 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>2 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>2 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">4,200,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-apt-101">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-apt-101">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="unit-card" data-unit-id="ae-apt-204">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-apartment-2.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-apartment-2.jpg"
+                  alt="شقة كورنر ثلاث غرف - شقق فاخرة"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">شقق فاخرة</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">شقة كورنر ثلاث غرف</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>195 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>3 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>3 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">5,800,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-apt-204">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-apt-204">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="unit-card" data-unit-id="ae-dup-301">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-duplex.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-duplex.jpg"
+                  alt="جاردن دوبلكس بحديقة خاصة - دوبلكس"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">دوبلكس</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">جاردن دوبلكس بحديقة خاصة</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>260 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>4 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>4 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">8,900,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-dup-301">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-dup-301">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="unit-card" data-unit-id="ae-dup-308">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-duplex-2.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-duplex-2.jpg"
+                  alt="سكاي دوبلكس بتراس بانورامي - دوبلكس"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">دوبلكس</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">سكاي دوبلكس بتراس بانورامي</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>295 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>4 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>4 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">10,400,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-dup-308">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-dup-308">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="unit-card" data-unit-id="ae-vil-401">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-villa.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-villa.jpg"
+                  alt="فيلا مستقلة — نموذج أوريليا - فيلات مستقلة"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">فيلات مستقلة</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">فيلا مستقلة — نموذج أوريليا</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>360 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>5 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>5 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">14,500,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-vil-401">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-vil-401">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="unit-card" data-unit-id="ae-vil-405">
+            <div class="unit-media">
+              <picture>
+                <source srcset="assets/images/unit-villa-2.webp" type="image/webp" />
+                <img
+                  src="assets/images/unit-villa-2.jpg"
+                  alt="فيلا مستقلة — نموذج سولاريس - فيلات مستقلة"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="unit-badge">فيلات مستقلة</span>
+            </div>
+            <div class="unit-body">
+              <h3 class="unit-title">فيلا مستقلة — نموذج سولاريس</h3>
+              <div class="unit-meta">
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>430 م²</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>6 غرف</span>
+                </span>
+                <span class="meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>6 حمام</span>
+                </span>
+              </div>
+              <div class="unit-price-row">
+                <span class="price-label">السعر يبدأ من</span>
+                <strong class="price-value">17,600,000 ج.م</strong>
+              </div>
+              <div class="unit-actions">
+                <button type="button" class="btn btn-outline" data-action="details" data-id="ae-vil-405">
+                  تفاصيل الوحدة
+                </button>
+                <button type="button" class="btn btn-primary" data-action="calculate" data-id="ae-vil-405">
+                  احسب القسط
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -321,18 +1019,18 @@
             <div class="summary-top">
               <span class="summary-eyebrow">ملخص خطة السداد التقديرية</span>
               <h3 class="summary-main-label" id="summary-installment-label">قيمة القسط الشهري</h3>
-              <div class="summary-main-value" id="summary-installment-value">0 ج.م</div>
+              <div class="summary-main-value" id="summary-installment-value">66,406 ج.م</div>
               <p class="summary-subnote" id="summary-installments-count">إجمالي 96 قسطاً متساوياً بدون فوائد</p>
             </div>
 
             <div class="summary-breakdown">
               <div class="breakdown-row">
                 <span>قيمة المقدم</span>
-                <strong id="summary-downpayment-value">0 ج.م</strong>
+                <strong id="summary-downpayment-value">1,125,000 ج.م</strong>
               </div>
               <div class="breakdown-row">
                 <span>المبلغ المتبقي للتقسيط</span>
-                <strong id="summary-remaining-value">0 ج.م</strong>
+                <strong id="summary-remaining-value">6,375,000 ج.م</strong>
               </div>
               <div class="breakdown-row">
                 <span>مدة السداد</span>
@@ -783,7 +1481,17 @@
 
       <div class="modal-body-grid">
         <div class="modal-media">
-          <img id="modal-unit-img" src="" alt="" />
+          <picture>
+            <source id="modal-unit-webp" srcset="assets/images/unit-apartment.webp" type="image/webp" />
+            <img
+              id="modal-unit-img"
+              src="assets/images/unit-apartment.jpg"
+              alt=""
+              width="1200"
+              height="896"
+              decoding="async"
+            />
+          </picture>
           <span class="unit-badge" id="modal-unit-category"></span>
         </div>
 

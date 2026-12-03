@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://adam-estates.vercel.app/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/hero-compound.jpg</image:loc>
+      <image:title>Adam Estates | آدم إستيتس</image:title>
+      <image:caption>منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-apartment.jpg</image:loc>
+      <image:title>شقة سكنية بإطلالة البحيرات (AE-A101)</image:title>
+      <image:caption>شقة سكنية بإطلالة البحيرات - شقق فاخرة في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-apartment-2.jpg</image:loc>
+      <image:title>شقة كورنر ثلاث غرف (AE-A204)</image:title>
+      <image:caption>شقة كورنر ثلاث غرف - شقق فاخرة في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-duplex.jpg</image:loc>
+      <image:title>جاردن دوبلكس بحديقة خاصة (AE-D301)</image:title>
+      <image:caption>جاردن دوبلكس بحديقة خاصة - دوبلكس في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-duplex-2.jpg</image:loc>
+      <image:title>سكاي دوبلكس بتراس بانورامي (AE-D308)</image:title>
+      <image:caption>سكاي دوبلكس بتراس بانورامي - دوبلكس في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-villa.jpg</image:loc>
+      <image:title>فيلا مستقلة — نموذج أوريليا (AE-V401)</image:title>
+      <image:caption>فيلا مستقلة — نموذج أوريليا - فيلات مستقلة في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://adam-estates.vercel.app/assets/images/unit-villa-2.jpg</image:loc>
+      <image:title>فيلا مستقلة — نموذج سولاريس (AE-V405)</image:title>
+      <image:caption>فيلا مستقلة — نموذج سولاريس - فيلات مستقلة في كمبوند آدم إستيتس</image:caption>
+    </image:image>
+  </url>
+</urlset>

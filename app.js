@@ -166,6 +166,15 @@ function normalizeArabicDigits(value) {
 }
 
 /**
+ * Derive the WebP sibling path for a local raster image.
+ * @param {string} imagePath
+ * @returns {string}
+ */
+function getWebpPath(imagePath) {
+  return imagePath.replace(/\.(jpe?g|png)$/i, '.webp');
+}
+
+/**
  * Smooth-scroll to a target element by ID.
  * @param {string} selector
  */
@@ -235,8 +244,12 @@ function initNavigation() {
    4. Scroll-Reveal & Animated KPI Counters (IntersectionObserver)
    ========================================================================== */
 function initScrollReveal() {
+  document.documentElement.classList.add('js');
   const revealElements = document.querySelectorAll('[data-reveal]');
-  if (!('IntersectionObserver' in window)) {
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!('IntersectionObserver' in window) || prefersReducedMotion) {
     revealElements.forEach((el) => el.classList.add('is-visible'));
     return;
   }
@@ -261,7 +274,26 @@ function initKpiCounters() {
   if (!kpiStrip) return;
 
   const counters = kpiStrip.querySelectorAll('[data-counter]');
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let hasAnimated = false;
+
+  const setFinalValues = () => {
+    counters.forEach((counter) => {
+      if (counter.dataset.type === 'text') {
+        counter.textContent = counter.dataset.final || '';
+      } else {
+        const target = Number(counter.dataset.target || 0);
+        const suffix = counter.dataset.suffix || '';
+        counter.textContent = `${target}${suffix}`;
+      }
+    });
+  };
+
+  if (prefersReducedMotion) {
+    setFinalValues();
+    return;
+  }
 
   const animateCounters = () => {
     if (hasAnimated) return;
@@ -321,7 +353,10 @@ function createUnitCardElement(unit) {
 
   article.innerHTML = `
     <div class="unit-media">
-      <img src="${unit.image}" alt="${unit.title} - ${unit.categoryLabel}" loading="lazy" />
+      <picture>
+        <source srcset="${getWebpPath(unit.image)}" type="image/webp" />
+        <img src="${unit.image}" alt="${unit.title} - ${unit.categoryLabel}" width="1200" height="896" loading="lazy" decoding="async" />
+      </picture>
       <span class="unit-badge">${unit.categoryLabel}</span>
     </div>
     <div class="unit-body">
@@ -372,6 +407,7 @@ function initUnitsShowcase(calculatorApi, bookingApi) {
   // Modal Elements
   const modal = document.getElementById('unit-modal');
   const modalCloseBtn = document.getElementById('modal-close-btn');
+  const modalWebp = document.getElementById('modal-unit-webp');
   const modalImg = document.getElementById('modal-unit-img');
   const modalCategory = document.getElementById('modal-unit-category');
   const modalCode = document.getElementById('modal-unit-code');
@@ -414,6 +450,9 @@ function initUnitsShowcase(calculatorApi, bookingApi) {
     activeUnit = unit;
     lastFocusedTrigger = triggerEl || document.activeElement;
 
+    if (modalWebp) {
+      modalWebp.srcset = getWebpPath(unit.image);
+    }
     modalImg.src = unit.image;
     modalImg.alt = `${unit.title} - ${unit.categoryLabel}`;
     modalCategory.textContent = unit.categoryLabel;
@@ -502,8 +541,10 @@ function initUnitsShowcase(calculatorApi, bookingApi) {
     scrollToSection('#booking');
   });
 
-  // Initial render
-  renderUnits('all');
+  // Preserve pre-rendered cards on initial load; render only if empty
+  if (grid.children.length === 0) {
+    renderUnits('all');
+  }
 }
 
 /* ==========================================================================
