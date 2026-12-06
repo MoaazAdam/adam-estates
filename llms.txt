@@ -1,64 +1,64 @@
-# Adam Estates | آدم إستيتس
+# Adam Estates
 
-> مجتمع سكني فاخر متكامل في قلب المربع الذهبي، التجمع الخامس، القاهرة الجديدة، مصر.
+> An integrated luxury residential community in the heart of the Golden Square, Fifth Settlement, New Cairo, Egypt.
 
-- **الموقع الرسمي**: https://adam-estates.vercel.app/
-- **اللغة**: العربية (ar-EG)
-- **هاتف المبيعات المباشرة**: 01000000000
-- **مواعيد العمل**: يومياً من 10 صباحاً حتى 8 مساءً
+- **Official Website**: https://adam-estates.vercel.app/
+- **Language**: English (en-EG)
+- **Direct Sales Hotline**: 01000000000
+- **Working Hours**: Daily from 10:00 AM to 8:00 PM
 
-## ملخص المشروع والحقائق الأساسية
+## Project Overview & Key Facts
 
-- **نسبة البناء**: 25% مباني سكنية مقابل 75% مساحات خضراء وبحيرات كريستالية وممرات مشاة خالية من السيارات السطحية.
-- **نطاق المساحات**: من 145 م² إلى 430 م².
-- **نطاق الأسعار**: من 4,200,000 ج.م إلى 17,600,000 ج.م.
-- **أنظمة السداد**: مقدم يبدأ من 10% (حتى 50%)، وتقسيط متساوٍ بدون فوائد من 3 إلى 8 سنوات (شهري أو ربع سنوي)، مع خصم خاص للدفع النقدي (الكاش).
-- **وديعة الصيانة**: 8% من قيمة الوحدة (تُدفع قبل الاستلام بـ 6 أشهر أو على دفعتين).
-- **موعد التسليم**: يبدأ تسليم المرحلة الأولى في الربع الثاني من عام 2027.
+- **Footprint Ratio**: 25% residential buildings vs. 75% lush green landscapes, crystal lagoons, and car-free pedestrian promenades.
+- **Area Range**: 145 m² to 430 m².
+- **Price Range**: 4,200,000 EGP to 17,600,000 EGP.
+- **Payment Plans**: Starting from 10% down payment (up to 50%), with equal interest-free installments over 3 to 8 years (monthly or quarterly), plus an exclusive cash discount.
+- **Maintenance Deposit**: 8% of unit value (payable 6 months prior to delivery or in two installments).
+- **Delivery Schedule**: Phase 1 delivery begins in Q2 2027.
 
-## الوحدات السكنية المتاحة
+## Available Residential Units
 
-- **شقة سكنية بإطلالة البحيرات** (`AE-A101`) — شقق فاخرة | المساحة: 145 م² | الغرف: 2 | الحمامات: 2 | السعر يبدأ من: 4,200,000 ج.م | التشطيب: تشطيب فندقي متكامل | التسليم: 2027
-- **شقة كورنر ثلاث غرف** (`AE-A204`) — شقق فاخرة | المساحة: 195 م² | الغرف: 3 | الحمامات: 3 | السعر يبدأ من: 5,800,000 ج.م | التشطيب: تشطيب فندقي متكامل | التسليم: 2027
-- **جاردن دوبلكس بحديقة خاصة** (`AE-D301`) — دوبلكس | المساحة: 260 م² | الغرف: 4 | الحمامات: 4 | السعر يبدأ من: 8,900,000 ج.م | التشطيب: تشطيب فندقي متكامل | التسليم: 2027
-- **سكاي دوبلكس بتراس بانورامي** (`AE-D308`) — دوبلكس | المساحة: 295 م² | الغرف: 4 | الحمامات: 4 | السعر يبدأ من: 10,400,000 ج.م | التشطيب: تشطيب فندقي متكامل | التسليم: 2027
-- **فيلا مستقلة — نموذج أوريليا** (`AE-V401`) — فيلات مستقلة | المساحة: 360 م² | الغرف: 5 | الحمامات: 5 | السعر يبدأ من: 14,500,000 ج.م | التشطيب: نصف تشطيب أو تشطيب كامل | التسليم: 2027
-- **فيلا مستقلة — نموذج سولاريس** (`AE-V405`) — فيلات مستقلة | المساحة: 430 م² | الغرف: 6 | الحمامات: 6 | السعر يبدأ من: 17,600,000 ج.م | التشطيب: نصف تشطيب أو تشطيب كامل | التسليم: 2027
+- **Lagoon View Residence** (`AE-A101`) — Luxury Apartment | Area: 145 m² | Bedrooms: 2 | Bathrooms: 2 | Starting Price: 4,200,000 EGP | Finishing: Full Hotel-Grade Finishing | Delivery: 2027
+- **Corner Three-Bedroom Apartment** (`AE-A204`) — Luxury Apartment | Area: 195 m² | Bedrooms: 3 | Bathrooms: 3 | Starting Price: 5,800,000 EGP | Finishing: Full Hotel-Grade Finishing | Delivery: 2027
+- **Private Garden Duplex** (`AE-D301`) — Duplex | Area: 260 m² | Bedrooms: 4 | Bathrooms: 4 | Starting Price: 8,900,000 EGP | Finishing: Full Hotel-Grade Finishing | Delivery: 2027
+- **Sky Duplex with Panoramic Terrace** (`AE-D308`) — Duplex | Area: 295 m² | Bedrooms: 4 | Bathrooms: 4 | Starting Price: 10,400,000 EGP | Finishing: Full Hotel-Grade Finishing | Delivery: 2027
+- **Standalone Villa — Aurelia Model** (`AE-V401`) — Standalone Villa | Area: 360 m² | Bedrooms: 5 | Bathrooms: 5 | Starting Price: 14,500,000 EGP | Finishing: Core & Shell or Fully Finished | Delivery: 2027
+- **Standalone Villa — Solaris Model** (`AE-V405`) — Standalone Villa | Area: 430 m² | Bedrooms: 6 | Bathrooms: 6 | Starting Price: 17,600,000 EGP | Finishing: Core & Shell or Fully Finished | Delivery: 2027
 
-## المرافق والخدمات
+## Amenities & Lifestyle
 
-- **كلوب هاوس فاخر**: مبنى اجتماعي وسبا متكامل وصالات استقبال خاصة لقاطني الكمبوند.
-- **حمامات سباحة مدفأة**: مسابح متنوعة الأعماق تعمل بأنظمة تدفئة ذكية للاستمتاع طوال العام.
-- **تراك جري ودراجات**: مسارات مخصصة بطول 3.5 كم وسط الحدائق بعيداً عن مسارات السيارات.
-- **منطقة تجارية**: ممشى تجاري يضم مطاعم عالمية، كافيهات، وسوبرماركت لخدمتك يومياً.
-- **أنظمة طاقة شمسية**: توليد طاقة نظيفة لإنارة الطرق والمرافق العامة وخفض تكاليف الصيانة.
-- **جراجات تحت الأرض**: مواقف مغطاة ومؤمنة بالكامل أسفل جميع العمارات مع نقاط شحن كهربائية.
-- **أمن وحراسة ذكية 24/7**: بوابات إلكترونية بنظام التعرف على اللوحات وكاميرات مراقبة مركزية.
-- **بحيرات وحدائق ترفيهية**: 75% مسطحات خضراء وبحيرات كريستالية مع مناطق آمنة مخصصة للأطفال.
+- **Luxury Clubhouse**: Social lounge, full-service spa, and private reception halls exclusively for residents.
+- **Heated Swimming Pools**: Multi-depth pools equipped with smart temperature control for year-round enjoyment.
+- **Jogging & Cycling Track**: Dedicated 3.5 km landscaped trails completely separated from vehicular roads.
+- **Commercial Promenade**: Curated retail strip featuring international dining, cafés, and a daily supermarket.
+- **Solar Energy Systems**: Clean solar power generation for street lighting and public facilities, reducing maintenance costs.
+- **Underground Parking**: Fully covered, secure subterranean garages beneath all buildings with EV charging stations.
+- **24/7 Smart Security**: Electronic gates with license plate recognition and centralized CCTV monitoring.
+- **Lagoons & Recreational Parks**: 75% green spaces and crystal lagoons with safe, dedicated children's play areas.
 
-## الموقع والمعالم القريبة
+## Strategic Location & Nearby Landmarks
 
-- **5 دقائق** من الجامعة الأمريكية بالقاهرة (AUC)
-- **10 دقائق** من طريق السويس
-- **15 دقيقة** من العاصمة الإدارية الجديدة
-- **20 دقيقة** من مطار القاهرة الدولي
+- **5 minutes** from The American University in Cairo (AUC)
+- **10 minutes** from Suez Road
+- **15 minutes** from the New Administrative Capital
+- **20 minutes** from Cairo International Airport
 
-## الأسئلة الشائعة
+## Frequently Asked Questions
 
-### ما هو نظام التشطيب المتاح للوحدات؟
-تُسلّم الشقق الفاخرة والدوبلكس في كمبوند آدم إستيتس بتشطيب فندقي متكامل يشمل التكييفات المركزية وأنظمة المنزل الذكي، بينما تتوفر الفيلات المستقلة بنظام النصف تشطيب أو التشطيب الكامل حسب رغبة العميل.
+### What finishing specifications are available for the units?
+Luxury apartments and duplexes at Adam Estates are delivered with full hotel-grade finishing, including central air conditioning and smart home readiness. Standalone villas are offered either core & shell or fully finished according to your preference.
 
-### ما هي مواعيد التسليم المحددة للمرحلة الحالية؟
-يبدأ تسليم المرحلة الأولى من مشروع آدم إستيتس في الربع الثاني من عام 2027، مع التزام تعاقدي واضح في الجدول الزمني لجميع الوحدات السكنية والمرافق الأساسية.
+### When is the scheduled delivery date for the current phase?
+Phase 1 delivery of Adam Estates begins in Q2 2027, backed by a clear contractual timeline covering all residential units and core community amenities.
 
-### كيف تُحتسب وديعة الصيانة ومتى يتم سدادها؟
-تبلغ وديعة الصيانة 8% من قيمة الوحدة وتُخصص بالكامل لإدارة وتشغيل المرافق والأمن والحدائق، ويتم سدادها قبل موعد الاستلام بـ 6 أشهر أو تقسيطها على دفعتين.
+### How is the maintenance deposit calculated and when is it due?
+The maintenance deposit is 8% of the unit price, dedicated entirely to managing and operating compound facilities, security, and landscaping. It is payable 6 months before handover or split into two installments.
 
-### ما هي أنظمة السداد المتاحة وهل توجد فوائد؟
-يوفر كمبوند آدم إستيتس خطط سداد مرنة تبدأ من 10% مقدم وتقسيط متساوٍ بدون فوائد حتى 8 سنوات بأقساط شهرية أو ربع سنوية، كما يتوفر خصم خاص عند السداد الفوري (الكاش).
+### What payment plans are available and is interest charged?
+Adam Estates offers flexible payment plans starting from a 10% down payment with equal, interest-free installments for up to 8 years (monthly or quarterly), alongside a special discount for full cash payments.
 
-### هل تشمل الوحدة مكاناً في الجراج وعضوية الكلوب هاوس؟
-نعم، كل وحدة تحصل على مكان مخصص في الجراجات تحت الأرض، كما تشمل التعاقدات الحالية أولوية الانضمام لعضوية الكلوب هاوس للملاك.
+### Does each unit include underground parking and Clubhouse membership?
+Yes, every residence includes a dedicated underground parking slot, and current contracts grant priority access to the residents-only Clubhouse membership.
 
-### كيف يمكنني حجز معاينة خاصة لموقع المشروع؟
-يمكنك ملء نموذج حجز المعاينة بالأسفل أو تحديد خطتك عبر حاسبة الأقساط والضغط على «احجز هذه الخطة»، وسيتواصل معك مستشار المبيعات لتأكيد الموعد وتوفير كتيب الأسعار.
+### How can I book a private site viewing?
+You can complete the private viewing form below or configure your preferred plan in the installment calculator and click "Book This Plan". A senior property advisor will contact you to confirm your appointment and share the full price brochure.

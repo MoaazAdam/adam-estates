@@ -3,43 +3,43 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://adam-estates.vercel.app/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/hero-compound.jpg</image:loc>
-      <image:title>Adam Estates | آدم إستيتس</image:title>
-      <image:caption>منظور معماري لكمبوند آدم إستيتس في التجمع الخامس وقت الغروب</image:caption>
+      <image:title>Adam Estates — Luxury Residential Community in New Cairo</image:title>
+      <image:caption>Architectural perspective of Adam Estates compound in Fifth Settlement, New Cairo at sunset</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-apartment.jpg</image:loc>
-      <image:title>شقة سكنية بإطلالة البحيرات (AE-A101)</image:title>
-      <image:caption>شقة سكنية بإطلالة البحيرات - شقق فاخرة في كمبوند آدم إستيتس</image:caption>
+      <image:title>Lagoon View Residence (AE-A101)</image:title>
+      <image:caption>Lagoon View Residence - Luxury Apartment at Adam Estates compound</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-apartment-2.jpg</image:loc>
-      <image:title>شقة كورنر ثلاث غرف (AE-A204)</image:title>
-      <image:caption>شقة كورنر ثلاث غرف - شقق فاخرة في كمبوند آدم إستيتس</image:caption>
+      <image:title>Corner Three-Bedroom Apartment (AE-A204)</image:title>
+      <image:caption>Corner Three-Bedroom Apartment - Luxury Apartment at Adam Estates compound</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-duplex.jpg</image:loc>
-      <image:title>جاردن دوبلكس بحديقة خاصة (AE-D301)</image:title>
-      <image:caption>جاردن دوبلكس بحديقة خاصة - دوبلكس في كمبوند آدم إستيتس</image:caption>
+      <image:title>Private Garden Duplex (AE-D301)</image:title>
+      <image:caption>Private Garden Duplex - Duplex residence at Adam Estates compound</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-duplex-2.jpg</image:loc>
-      <image:title>سكاي دوبلكس بتراس بانورامي (AE-D308)</image:title>
-      <image:caption>سكاي دوبلكس بتراس بانورامي - دوبلكس في كمبوند آدم إستيتس</image:caption>
+      <image:title>Sky Duplex with Panoramic Terrace (AE-D308)</image:title>
+      <image:caption>Sky Duplex with Panoramic Terrace - Duplex residence at Adam Estates compound</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-villa.jpg</image:loc>
-      <image:title>فيلا مستقلة — نموذج أوريليا (AE-V401)</image:title>
-      <image:caption>فيلا مستقلة — نموذج أوريليا - فيلات مستقلة في كمبوند آدم إستيتس</image:caption>
+      <image:title>Standalone Villa — Aurelia Model (AE-V401)</image:title>
+      <image:caption>Standalone Villa — Aurelia Model at Adam Estates compound</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://adam-estates.vercel.app/assets/images/unit-villa-2.jpg</image:loc>
-      <image:title>فيلا مستقلة — نموذج سولاريس (AE-V405)</image:title>
-      <image:caption>فيلا مستقلة — نموذج سولاريس - فيلات مستقلة في كمبوند آدم إستيتس</image:caption>
+      <image:title>Standalone Villa — Solaris Model (AE-V405)</image:title>
+      <image:caption>Standalone Villa — Solaris Model at Adam Estates compound</image:caption>
     </image:image>
   </url>
 </urlset>

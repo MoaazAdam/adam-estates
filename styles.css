@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Adam Estates | آدم إستيتس — Luxury Architectural Design System (RTL)
+   Adam Estates — Luxury Architectural Design System (LTR)
    ========================================================================== */
 
 :root {
@@ -18,8 +18,8 @@
   --success-color: #2c6e49;
 
   /* Typography */
-  --font-display: 'Cairo', system-ui, -apple-system, sans-serif;
-  --font-body: 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
 
   /* Radii & Elevation */
   --radius-sm: 8px;
@@ -356,7 +356,7 @@ ul {
   flex-direction: column;
   padding: 1.5rem;
   box-shadow: var(--shadow-lg);
-  transform: translateX(100%);
+  transform: translateX(-100%);
   transition: transform var(--transition-med);
 }
 

@@ -1,5 +1,5 @@
 /**
- * Adam Estates | آدم إستيتس — Interactive Landing Page Controller
+ * Adam Estates — Interactive Landing Page Controller
  * Pure ES6+ Vanilla JavaScript (Zero external dependencies)
  */
 'use strict';
@@ -11,133 +11,133 @@ const UNITS_DATA = [
   {
     id: 'ae-apt-101',
     code: 'AE-A101',
-    title: 'شقة سكنية بإطلالة البحيرات',
+    title: 'Lagoon View Residence',
     category: 'apartment',
-    categoryLabel: 'شقق فاخرة',
+    categoryLabel: 'Luxury Apartment',
     area: 145,
     bedrooms: 2,
     bathrooms: 2,
     price: 4200000,
-    floor: 'الدور الثاني',
-    finishing: 'تشطيب فندقي متكامل',
+    floor: '2nd Floor',
+    finishing: 'Full Hotel-Grade Finishing',
     delivery: '2027',
     image: 'assets/images/unit-apartment.jpg',
     description:
-      'شقة فاخرة بتصميم عصري رحب وإطلالة مباشرة على البحيرات الكريستالية والممشى الأخضر، مع تراس واسع ونوافذ بانورامية عازلة للصوت والحرارة.',
+      'A refined contemporary apartment with direct views over the crystal lagoons and green promenade, featuring a spacious terrace and sound- and heat-insulated panoramic windows.',
     features: [
-      'تكييف مركزي موفر للطاقة',
-      'تجهيزات المنزل الذكي (Smart Home)',
-      'مكان مخصص في الجراج تحت الأرض',
+      'Energy-efficient central air conditioning',
+      'Smart Home automation readiness',
+      'Dedicated underground parking slot',
     ],
   },
   {
     id: 'ae-apt-204',
     code: 'AE-A204',
-    title: 'شقة كورنر ثلاث غرف',
+    title: 'Corner Three-Bedroom Apartment',
     category: 'apartment',
-    categoryLabel: 'شقق فاخرة',
+    categoryLabel: 'Luxury Apartment',
     area: 195,
     bedrooms: 3,
     bathrooms: 3,
     price: 5800000,
-    floor: 'الدور الرابع',
-    finishing: 'تشطيب فندقي متكامل',
+    floor: '4th Floor',
+    finishing: 'Full Hotel-Grade Finishing',
     delivery: '2027',
     image: 'assets/images/unit-apartment-2.jpg',
     description:
-      'وحدة زاوية مميزة تضمن الخصوصية والتهوية الطبيعية من اتجاهين، تضم غرفة ماستر بدريسنج روم ومطبخاً مفتوحاً بتصميم أوروبي.',
+      'A signature corner residence offering dual-aspect natural ventilation and privacy, complete with a master suite, walk-in dressing room, and European-style open kitchen.',
     features: [
-      'إطلالة مفتوحة على الحديقة المركزية',
-      'غرفة مربية بحمام مستقل',
-      'مصاعد بانورامية فائقة السرعة',
+      'Open view of the central park',
+      'En-suite maid’s room',
+      'High-speed panoramic elevators',
     ],
   },
   {
     id: 'ae-dup-301',
     code: 'AE-D301',
-    title: 'جاردن دوبلكس بحديقة خاصة',
+    title: 'Private Garden Duplex',
     category: 'duplex',
-    categoryLabel: 'دوبلكس',
+    categoryLabel: 'Duplex',
     area: 260,
     bedrooms: 4,
     bathrooms: 4,
     price: 8900000,
-    floor: 'الأرضي + الأول (مع حديقة 75 م²)',
-    finishing: 'تشطيب فندقي متكامل',
+    floor: 'Ground + 1st (75 m² Garden)',
+    finishing: 'Full Hotel-Grade Finishing',
     delivery: '2027',
     image: 'assets/images/unit-duplex.jpg',
     description:
-      'دوبلكس عائلي بمدخل خاص وحديقة خضراء مسوّرة، يجمع بين رحابة الفيلات ومرونة الشقق مع صالة استقبال مزدوجة الارتفاع.',
+      'A family duplex with a private entrance and walled landscaped garden, blending villa-like spaciousness with apartment convenience and a double-height reception area.',
     features: [
-      'مدخل خاص وحديقة بمساحة 75 م²',
-      'سقف مزدوج الارتفاع (Double Height)',
-      'موقفان مخصصان في الجراج',
+      'Private entrance & 75 m² landscaped garden',
+      'Double-height reception ceiling',
+      'Two dedicated underground parking slots',
     ],
   },
   {
     id: 'ae-dup-308',
     code: 'AE-D308',
-    title: 'سكاي دوبلكس بتراس بانورامي',
+    title: 'Sky Duplex with Panoramic Terrace',
     category: 'duplex',
-    categoryLabel: 'دوبلكس',
+    categoryLabel: 'Duplex',
     area: 295,
     bedrooms: 4,
     bathrooms: 4,
     price: 10400000,
-    floor: 'العلوي + الروف (تراس 60 م²)',
-    finishing: 'تشطيب فندقي متكامل',
+    floor: 'Upper + Roof (60 m² Terrace)',
+    finishing: 'Full Hotel-Grade Finishing',
     delivery: '2027',
     image: 'assets/images/unit-duplex-2.jpg',
     description:
-      'إطلالة مرتفعة بانورامية على كامل كمبوند آدم إستيتس، مع روف لاونج مجهز للجلسات العائلية والضيافة المسائية.',
+      'Elevated panoramic vistas across Adam Estates, complemented by a private roof lounge designed for family gatherings and evening entertaining.',
     features: [
-      'تراس روف خاص بإطلالة مفتوحة',
-      'غرفة معيشة علوية منفصلة',
-      'أعلى معايير العزل الحراري والصوتي',
+      'Private roof terrace with open views',
+      'Separate upper-level family living room',
+      'Superior thermal and acoustic insulation',
     ],
   },
   {
     id: 'ae-vil-401',
     code: 'AE-V401',
-    title: 'فيلا مستقلة — نموذج أوريليا',
+    title: 'Standalone Villa — Aurelia Model',
     category: 'villa',
-    categoryLabel: 'فيلات مستقلة',
+    categoryLabel: 'Standalone Villa',
     area: 360,
     bedrooms: 5,
     bathrooms: 5,
     price: 14500000,
-    floor: 'أرضي + أول + روف (أرض 440 م²)',
-    finishing: 'نصف تشطيب أو تشطيب كامل',
+    floor: 'G + 1st + Roof (440 m² Land)',
+    finishing: 'Core & Shell or Fully Finished',
     delivery: '2027',
     image: 'assets/images/unit-villa.jpg',
     description:
-      'فيلا مستقلة بواجهات حجرية فاخرة وتفاصيل برونزية دافئة، تحيط بها حديقة خاصة ومسبح مصمم للاسترخاء والخصوصية التامة.',
+      'An independent villa with natural stone facades and warm bronze accents, surrounded by a private garden and bespoke pool for effortless relaxation and complete privacy.',
     features: [
-      'مسبح خاص وحديقة محيطة',
-      'غرفة سائق وغرفة مربية مستقلتان',
-      'بوابة دخول خاصة للفيلا',
+      'Private swimming pool & wraparound garden',
+      'Separate driver’s and maid’s quarters',
+      'Private gated villa entrance',
     ],
   },
   {
     id: 'ae-vil-405',
     code: 'AE-V405',
-    title: 'فيلا مستقلة — نموذج سولاريس',
+    title: 'Standalone Villa — Solaris Model',
     category: 'villa',
-    categoryLabel: 'فيلات مستقلة',
+    categoryLabel: 'Standalone Villa',
     area: 430,
     bedrooms: 6,
     bathrooms: 6,
     price: 17600000,
-    floor: 'أرضي + أول + روف (أرض 560 م²)',
-    finishing: 'نصف تشطيب أو تشطيب كامل',
+    floor: 'G + 1st + Roof (560 m² Land)',
+    finishing: 'Core & Shell or Fully Finished',
     delivery: '2027',
     image: 'assets/images/unit-villa-2.jpg',
     description:
-      'أرقى نماذج الفيلات المستقلة في آدم إستيتس على ناصية رئيسية مباشرة أمام البحيرة الكريستالية، بمساحات ضيافة فسيحة ومصعد داخلي اختياري.',
+      'The flagship standalone villa at Adam Estates, positioned on a prime corner plot directly facing the crystal lagoon with expansive entertaining halls and an optional private elevator.',
     features: [
-      'إطلالة مباشرة على البحيرة الرئيسية',
-      'مسبح إنفينيتي وتراس خارجي مظلل',
-      'نظام طاقة شمسية هجين مخصص للفيلا',
+      'Direct frontage on the main crystal lagoon',
+      'Infinity pool & shaded outdoor terrace',
+      'Dedicated hybrid solar energy system',
     ],
   },
 ];
@@ -148,12 +148,12 @@ const UNITS_DATA = [
 const numberFormatter = new Intl.NumberFormat('en-US');
 
 /**
- * Format numeric EGP values cleanly for Arabic UI.
+ * Format numeric EGP values cleanly for English UI.
  * @param {number} amount
  * @returns {string}
  */
 function formatCurrency(amount) {
-  return `${numberFormatter.format(Math.round(amount))} ج.م`;
+  return `${numberFormatter.format(Math.round(amount))} EGP`;
 }
 
 /**
@@ -366,31 +366,31 @@ function createUnitCardElement(unit) {
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M4 8V4H8M20 8V4H16M4 16V20H8M20 16V20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          <span>${unit.area} م²</span>
+          <span>${unit.area} m²</span>
         </span>
         <span class="meta-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M3 7V18M3 14H21V18M21 14V11C21 9.9 20.1 9 19 9H11V14M7 11.5C7.8 11.5 8.5 10.8 8.5 10C8.5 9.2 7.8 8.5 7 8.5C6.2 8.5 5.5 9.2 5.5 10C5.5 10.8 6.2 11.5 7 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          <span>${unit.bedrooms} غرف</span>
+          <span>${unit.bedrooms} Beds</span>
         </span>
         <span class="meta-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M4 12H20V15C20 17.2 18.2 19 16 19H8C5.8 19 4 17.2 4 15V12ZM7 12V6C7 4.9 7.9 4 9 4C10.1 4 11 4.9 11 6V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          <span>${unit.bathrooms} حمام</span>
+          <span>${unit.bathrooms} Baths</span>
         </span>
       </div>
       <div class="unit-price-row">
-        <span class="price-label">السعر يبدأ من</span>
+        <span class="price-label">Starting From</span>
         <strong class="price-value">${formatCurrency(unit.price)}</strong>
       </div>
       <div class="unit-actions">
         <button type="button" class="btn btn-outline" data-action="details" data-id="${unit.id}">
-          تفاصيل الوحدة
+          Unit Details
         </button>
         <button type="button" class="btn btn-primary" data-action="calculate" data-id="${unit.id}">
-          احسب القسط
+          Calculate Plan
         </button>
       </div>
     </div>
@@ -456,16 +456,16 @@ function initUnitsShowcase(calculatorApi, bookingApi) {
     modalImg.src = unit.image;
     modalImg.alt = `${unit.title} - ${unit.categoryLabel}`;
     modalCategory.textContent = unit.categoryLabel;
-    modalCode.textContent = `كود الوحدة: ${unit.code}`;
+    modalCode.textContent = `Unit Code: ${unit.code}`;
     modalTitle.textContent = unit.title;
     modalPrice.textContent = formatCurrency(unit.price);
     modalDesc.textContent = unit.description;
 
     modalSpecs.innerHTML = `
-      <div class="spec-box"><span>المساحة</span><strong>${unit.area} م²</strong></div>
-      <div class="spec-box"><span>الغرف / الحمامات</span><strong>${unit.bedrooms} غرف · ${unit.bathrooms} حمام</strong></div>
-      <div class="spec-box"><span>الطابق / المساحة الخارجية</span><strong>${unit.floor}</strong></div>
-      <div class="spec-box"><span>التشطيب والتسليم</span><strong>${unit.finishing} (${unit.delivery})</strong></div>
+      <div class="spec-box"><span>Built-up Area</span><strong>${unit.area} m²</strong></div>
+      <div class="spec-box"><span>Beds / Baths</span><strong>${unit.bedrooms} Beds · ${unit.bathrooms} Baths</strong></div>
+      <div class="spec-box"><span>Floor / Outdoor</span><strong>${unit.floor}</strong></div>
+      <div class="spec-box"><span>Finishing & Delivery</span><strong>${unit.finishing} (${unit.delivery})</strong></div>
     `;
 
     modalFeatures.innerHTML = unit.features.map((feat) => `<li>${feat}</li>`).join('');
@@ -572,7 +572,7 @@ function initCalculator(bookingApi) {
   let latestPlan = {};
 
   /**
-   * Paint RTL-aware progress fill on range slider track.
+   * Paint LTR-aware progress fill on range slider track.
    * @param {HTMLInputElement} slider
    */
   const syncSliderTrack = (slider) => {
@@ -580,8 +580,8 @@ function initCalculator(bookingApi) {
     const max = Number(slider.max);
     const val = Number(slider.value);
     const percent = ((val - min) / (max - min)) * 100;
-    // In RTL, 0% starts from the right side, so gradient goes "to left"
-    slider.style.background = `linear-gradient(to left, #a67c37 ${percent}%, #e7e0d4 ${percent}%)`;
+    // In LTR, 0% starts from the left side, so gradient goes "to right"
+    slider.style.background = `linear-gradient(to right, #a67c37 ${percent}%, #e7e0d4 ${percent}%)`;
   };
 
   const updateCalculation = () => {
@@ -597,16 +597,16 @@ function initCalculator(bookingApi) {
 
     priceDisplay.textContent = formatCurrency(price);
     downDisplay.textContent = `${downPercent}%`;
-    yearsDisplay.textContent = `${years} سنوات`;
+    yearsDisplay.textContent = `${years} Years`;
 
     summaryLabel.textContent =
-      frequency === 'monthly' ? 'قيمة القسط الشهري' : 'قيمة القسط الربع سنوي';
+      frequency === 'monthly' ? 'Monthly Installment' : 'Quarterly Installment';
     summaryValue.textContent = formatCurrency(installmentAmount);
-    summaryCount.textContent = `إجمالي ${totalInstallments} قسطاً متساوياً بدون فوائد`;
+    summaryCount.textContent = `Total of ${totalInstallments} equal interest-free installments`;
 
     summaryDown.textContent = formatCurrency(downAmount);
     summaryRemaining.textContent = formatCurrency(remaining);
-    summaryYears.textContent = `${years} سنوات`;
+    summaryYears.textContent = `${years} Years`;
 
     syncSliderTrack(priceInput);
     syncSliderTrack(downInput);
@@ -618,7 +618,7 @@ function initCalculator(bookingApi) {
       downAmount,
       remaining,
       years,
-      frequencyLabel: frequency === 'monthly' ? 'شهري' : 'ربع سنوي',
+      frequencyLabel: frequency === 'monthly' ? 'Monthly' : 'Quarterly',
       installmentAmount,
     };
   };
@@ -719,7 +719,7 @@ function initBookingForm() {
   const validateFullName = () => {
     const val = fullNameInput.value.trim();
     if (val.length < 3) {
-      return setFieldError(fullNameInput, 'error-fullName', 'يرجى إدخال الاسم الكامل (3 أحرف على الأقل).');
+      return setFieldError(fullNameInput, 'error-fullName', 'Please enter your full name (at least 3 characters).');
     }
     return setFieldError(fullNameInput, 'error-fullName', '');
   };
@@ -731,7 +731,7 @@ function initBookingForm() {
       return setFieldError(
         phoneInput,
         'error-phone',
-        'يرجى إدخال رقم موبايل مصري صحيح مكون من 11 رقماً يبدأ بـ 01.'
+        'Please enter a valid 11-digit Egyptian mobile number starting with 01.'
       );
     }
     phoneInput.value = normalized;
@@ -740,17 +740,17 @@ function initBookingForm() {
 
   const validateUnitType = () => {
     if (!unitTypeSelect.value) {
-      return setFieldError(unitTypeSelect, 'error-unitType', 'يرجى اختيار نوع الوحدة المطلوبة.');
+      return setFieldError(unitTypeSelect, 'error-unitType', 'Please select your preferred unit type.');
     }
     return setFieldError(unitTypeSelect, 'error-unitType', '');
   };
 
   const validateVisitDate = () => {
     if (!visitDateInput.value) {
-      return setFieldError(visitDateInput, 'error-visitDate', 'يرجى تحديد الموعد المفضل للزيارة.');
+      return setFieldError(visitDateInput, 'error-visitDate', 'Please select your preferred visit date.');
     }
     if (visitDateInput.value < todayIso) {
-      return setFieldError(visitDateInput, 'error-visitDate', 'يرجى اختيار تاريخ حالي أو مستقبلي.');
+      return setFieldError(visitDateInput, 'error-visitDate', 'Please choose today or a future date.');
     }
     return setFieldError(visitDateInput, 'error-visitDate', '');
   };
@@ -777,7 +777,7 @@ function initBookingForm() {
     const chosenType = unitTypeSelect.value;
     const chosenDate = visitDateInput.value;
 
-    successMsg.textContent = `أهلاً بك يا ${visitorName}. تم تسجيل طلب معاينة لوحدة (${chosenType}) بتاريخ ${chosenDate} بنجاح، وسيتواصل معك مستشار المبيعات على الرقم ${phoneInput.value} لتأكيد الموعد وإرسال الكتيب.`;
+    successMsg.textContent = `Welcome, ${visitorName}. Your private viewing request for a ${chosenType} on ${chosenDate} has been received. A senior property advisor will contact you shortly at ${phoneInput.value} to confirm your appointment and send the brochure.`;
 
     form.hidden = true;
     successBox.hidden = false;
@@ -792,7 +792,7 @@ function initBookingForm() {
 
   return {
     prefillPlan(plan) {
-      notesInput.value = `خطة السداد المختارة:\n• سعر الوحدة: ${formatCurrency(plan.price)}\n• المقدم (${plan.downPercent}%): ${formatCurrency(plan.downAmount)}\n• مدة التقسيط: ${plan.years} سنوات (${plan.frequencyLabel})\n• قيمة القسط التقديرية: ${formatCurrency(plan.installmentAmount)}`;
+      notesInput.value = `Selected Payment Plan:\n• Unit Price: ${formatCurrency(plan.price)}\n• Down Payment (${plan.downPercent}%): ${formatCurrency(plan.downAmount)}\n• Duration: ${plan.years} Years (${plan.frequencyLabel})\n• Estimated Installment: ${formatCurrency(plan.installmentAmount)}`;
       if (successBox.hidden === false) {
         successBox.hidden = true;
         form.hidden = false;
@@ -801,7 +801,7 @@ function initBookingForm() {
     },
     prefillUnit(unit) {
       unitTypeSelect.value = unit.categoryLabel;
-      notesInput.value = `أرغب في معاينة الوحدة: ${unit.title} (${unit.code}) — مساحة ${unit.area} م² بسعر ${formatCurrency(unit.price)}.`;
+      notesInput.value = `I would like to schedule a viewing for: ${unit.title} (${unit.code}) — ${unit.area} m², starting at ${formatCurrency(unit.price)}.`;
       if (successBox.hidden === false) {
         successBox.hidden = true;
         form.hidden = false;
