@@ -36,6 +36,11 @@ A high-converting, Arabic (`lang="ar"`, `dir="rtl"`), zero-dependency luxury rea
   - **"احجز هذه الخطة"** pre-fills the booking form notes with the exact selected payment breakdown.
 - **Compound Amenities, Strategic Location Map & FAQ Accordion:** 8 lifestyle feature cards, New Cairo proximity landmarks, and an accessible FAQ accordion.
 - **Client-Side Validated Booking Form:** Validates Egyptian mobile format (`01XXXXXXXXX`, including Arabic-Indic numeral normalization) and displays a confirmation card without page reload.
+- **Single-Page SEO, GEO & WebP Media:**
+  - Full metadata (`description`, `robots`, `theme-color`), canonical & `hreflang` (`ar-EG`, `ar`, `x-default`), Open Graph, Twitter Cards, and SVG favicon (`assets/favicon.svg`).
+  - Embedded JSON-LD `@graph` structured data (`ApartmentComplex`, `ItemList` with `Apartment`/`SingleFamilyResidence` & `Offer` schemas, and `FAQPage`).
+  - Crawler & AI discovery files: `robots.txt`, image-extended `sitemap.xml`, and `llms.txt` with structured Arabic compound facts, unit specs, pricing, and FAQs.
+  - Progressive-enhancement pre-rendering (`html.js` guard) and `<picture>` elements serving `.webp` renders with `.jpg` fallbacks.
 
 ---
 
@@ -43,11 +48,17 @@ A high-converting, Arabic (`lang="ar"`, `dir="rtl"`), zero-dependency luxury rea
 
 ```text
 adam-estates/
-├── index.html              # Semantic HTML5 (lang="ar" dir="rtl")
+├── index.html              # Semantic HTML5 (lang="ar" dir="rtl"), SEO meta & JSON-LD
 ├── styles.css              # Custom CSS3 design tokens, Grid/Flexbox, animations
 ├── app.js                  # Modular ES6+ Vanilla JavaScript controller
+├── robots.txt              # Search & AI crawler directives
+├── sitemap.xml             # XML sitemap with image:image entries
+├── llms.txt                # Structured Arabic project facts for LLMs & AI search
 ├── assets/
-│   └── images/             # Local architectural renders (hero, apartment, duplex, villa)
+│   ├── favicon.svg         # Brand SVG icon
+│   └── images/             # Compound & unit renders (.webp + .jpg fallbacks)
+├── docs/
+│   └── screenshots/        # Desktop & mobile README screenshots
 └── README.md               # Documentation & deployment guide
 ```
 
