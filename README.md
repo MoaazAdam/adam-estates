@@ -1,6 +1,6 @@
 # Adam Estates — New Cairo Luxury Real Estate Landing Page
 
-A high-converting, English (`lang="en"`, `dir="ltr"`), zero-dependency luxury real estate landing page for **Adam Estates** in Fifth Settlement, New Cairo. Built with pure semantic HTML5, custom CSS3, and modular ES6+ Vanilla JavaScript — ready for instant static deployment on Vercel.
+A high-converting, English (`lang="en"`, `dir="ltr"`), zero-dependency luxury real estate landing page for **Adam Estates** in Fifth Settlement, New Cairo. Built with pure semantic HTML5, custom CSS3, and modular ES6+ Vanilla JavaScript.
 
 ### Live Demo
 - **English (LTR):** https://adam-estates.vercel.app/
